@@ -3,7 +3,7 @@
 int main() {
     int a[100], b[100], n, i;
     int *p = a, *q = b;
-    printf("Enter size: ");
+    printf("Enter size less tha 100: ");
     scanf("%d", &n);
     printf("Enter elements: ");
     for (i = 0; i < n; i++) {
@@ -14,7 +14,8 @@ int main() {
     }
     printf("Copied array: ");
     for (i = 0; i < n; i++) {
-        printf("%d ", *(q + i));
-    }
-    return 0;
-}
+          printf("%d ", *(q + i));
+      }
+          printf("\n");
+      return 0;
+  }

@@ -4,7 +4,8 @@ int main() {
     char s1[100], s2[100];
     char *p = s1, *q = s2;
     printf("Enter string: ");
-    scanf("%s", s1);
+    fgets(s1, sizeof(s1), stdin);
+    //scanf("%s", s1);
     while (*p != '\0') {
         *q = *p;
         p++;

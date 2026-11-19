@@ -5,7 +5,9 @@ int main() {
     char *p = s;
     int len = 0;
     printf("Enter string: ");
-    scanf("%s", s);
+    //scanf("%s", s);
+    fgets(s, sizeof(s), stdin);
+
     while (*p != '\0') {
         len++;
         p++;
